@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Solutions & Analytics Consulting</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    :root {
+      --brand-primary: #0d6efd;
+      --brand-dark: #0f172a;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #334155;
+      scroll-behavior: smooth;
+    }
+    .hero-section {
+      background: linear-gradient(135deg, var(--brand-dark) 0%, #1e293b 100%);
+      color: white;
+      padding: 100px 0 80px;
+    }
+    .service-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      height: 100%;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+    }
+    .icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #eff6ff;
+      color: var(--brand-primary);
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .contact-card {
+      border-radius: 16px;
+      border: none;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><i class="bi bi-cpu me-2"></i>Digital Solutions</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#services">Solutions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why-us">Why Work With Us</a></li>
+          <li class="nav-item"><a class="btn btn-primary btn-sm ms-lg-3 px-3 mt-2 mt-lg-0" href="#inquiry">Request a Quote</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="container text-center">
+      <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2 mb-3 rounded-pill">
+        Automation • Dashboards • Custom Web Portals
+      </span>
+      <h1 class="display-4 fw-bold mb-3">Turn Manual Workflows Into<br />Smart Digital Solutions</h1>
+      <p class="lead text-light opacity-75 mx-auto mb-4" style="max-width: 680px;">
+        Custom internal web applications, automated reporting dashboards, and data-driven tools built to save time and boost business performance.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="#inquiry" class="btn btn-primary btn-lg px-4">Start a Project</a>
+        <a href="#services" class="btn btn-outline-light btn-lg px-4">Explore Services</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services Section -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Digital Solutions Offered</h2>
+        <p class="text-muted">Practical, scalable systems tailored to your exact operations.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card p-4 bg-white">
+            <div class="icon-box"><i class="bi bi-window-stack"></i></div>
+            <h5 class="fw-bold">Custom Web Portals</h5>
+            <p class="text-muted mb-0">Role-based portals for expense tracking, HR records, vendor requests, attendance tracking, and field operations—with zero server fees.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card p-4 bg-white">
+            <div class="icon-box"><i class="bi bi-graph-up-arrow"></i></div>
+            <h5 class="fw-bold">BI & Excel Dashboards</h5>
+            <p class="text-muted mb-0">Automated Excel, Power Query, and web-based dashboards that convert messy spreadsheets into clear KPIs and executive insights.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card p-4 bg-white">
+            <div class="icon-box"><i class="bi bi-gear-wide-connected"></i></div>
+            <h5 class="fw-bold">Workflow Automation</h5>
+            <p class="text-muted mb-0">Automate approvals, PDF/CSV report generation, email alerts, and Google Workspace integrations to eliminate repetitive data entry.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card p-4 bg-white">
+            <div class="icon-box"><i class="bi bi-geo-alt"></i></div>
+            <h5 class="fw-bold">Location & Field Tools</h5>
+            <p class="text-muted mb-0">Interactive map pinning, GPS shift tracking, and territory coverage views built with Leaflet and OpenStreetMap.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card p-4 bg-white">
+            <div class="icon-box"><i class="bi bi-bar-chart-steps"></i></div>
+            <h5 class="fw-bold">SFE & Commercial Analytics</h5>
+            <p class="text-muted mb-0">Sales force effectiveness frameworks, incentive design models, and market data interpretation tailored for commercial teams.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card p-4 bg-white">
+            <div class="icon-box"><i class="bi bi-mortarboard"></i></div>
+            <h5 class="fw-bold">Technical Training</h5>
+            <p class="text-muted mb-0">Hands-on corporate workshops in advanced Excel, PivotTables, data hygiene, dashboarding, and practical AI analytics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section id="why-us" class="py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Built for Real-World Operations</h2>
+          <p class="text-muted mb-4">
+            We don't just write code—we solve operational bottlenecks. Every solution is designed for easy adoption, clean data governance, and minimal ongoing maintenance cost.
+          </p>
+          <ul class="list-unstyled">
+            <li class="mb-3 d-flex align-items-start">
+              <i class="bi bi-check-circle-fill text-primary me-3 fs-5"></i>
+              <div><strong>Zero Monthly Hosting Bloat:</strong> Leverage Google Workspace and modern cloud tools you already own.</div>
+            </li>
+            <li class="mb-3 d-flex align-items-start">
+              <i class="bi bi-check-circle-fill text-primary me-3 fs-5"></i>
+              <div><strong>Fast Turnaround:</strong> Rapid prototyping so you see working results early.</div>
+            </li>
+            <li class="mb-3 d-flex align-items-start">
+              <i class="bi bi-check-circle-fill text-primary me-3 fs-5"></i>
+              <div><strong>Arabic & English Friendly:</strong> Full UTF-8 support for bilingual teams and Excel exports.</div>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 p-md-5 bg-dark text-white rounded-4 shadow">
+            <h4 class="fw-bold mb-3">Simple 3-Step Process</h4>
+            <div class="d-flex mb-3">
+              <span class="badge bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width:32px;height:32px;">1</span>
+              <div><strong>Share Your Challenge</strong><br><small class="text-light opacity-75">Submit an inquiry with your goals or current bottleneck.</small></div>
+            </div>
+            <div class="d-flex mb-3">
+              <span class="badge bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width:32px;height:32px;">2</span>
+              <div><strong>Design & Build</strong><br><small class="text-light opacity-75">Receive a tailored demo, clear timeline, and transparent quote.</small></div>
+            </div>
+            <div class="d-flex">
+              <span class="badge bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width:32px;height:32px;">3</span>
+              <div><strong>Launch & Support</strong><br><small class="text-light opacity-75">Deploy live with team handover and documentation.</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form Section -->
+  <section id="inquiry" class="py-5 bg-light">
+    <div class="container py-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card contact-card p-4 p-md-5 bg-white">
+            <div class="text-center mb-4">
+              <h2 class="fw-bold">Send a Project Inquiry</h2>
+              <p class="text-muted">Tell us about what you need and we'll get back to you within 24 hours.</p>
+            </div>
+
+            <div id="formAlert" class="alert d-none" role="alert"></div>
+
+            <form id="inquiryForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label fw-semibold">Full Name *</label>
+                  <input type="text" class="form-control" id="name" required placeholder="e.g., Ahmed Hassan" />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-semibold">Email Address *</label>
+                  <input type="email" class="form-control" id="email" required placeholder="name@company.com" />
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label fw-semibold">Phone / WhatsApp</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+20 10..." />
+                </div>
+                <div class="col-md-6">
+                  <label for="service" class="form-label fw-semibold">Service Needed *</label>
+                  <select class="form-select" id="service" required>
+                    <option value="" selected disabled>Choose a solution...</option>
+                    <option value="Custom Web Portal">Custom Web Portal (Google Apps Script)</option>
+                    <option value="BI & Excel Dashboard">BI & Excel Dashboard / Power Query</option>
+                    <option value="Workflow Automation">Workflow & Email Automation</option>
+                    <option value="Location & Field Tools">Location & Field Tracking Tool</option>
+                    <option value="SFE & Commercial Analytics">SFE & Commercial Analytics</option>
+                    <option value="Corporate Training">Technical Excel / Analytics Training</option>
+                    <option value="Other">Other / Custom Request</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label fw-semibold">Project Details *</label>
+                  <textarea class="form-control" id="message" rows="4" required placeholder="Briefly describe your workflow, goals, or questions..."></textarea>
+                </div>
+                <div class="col-12 mt-4">
+                  <button type="submit" id="submitBtn" class="btn btn-primary btn-lg w-100">
+                    <span id="btnText">Submit Inquiry</span>
+                    <span id="btnSpinner" class="spinner-border spinner-border-sm ms-2 d-none" role="status"></span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-4 text-center">
+    <div class="container">
+      <p class="mb-0 small opacity-75">© <span id="year"></span> Digital Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL BELOW
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxSyO9vLz0tQKUQijgHhBcvh_8Fro4FJb2sd-TU7GEYyqUMabscY_YgwaJNQGWYrq-u/exec";
+
+    const form = document.getElementById("inquiryForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const btnText = document.getElementById("btnText");
+    const btnSpinner = document.getElementById("btnSpinner");
+    const formAlert = document.getElementById("formAlert");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      // Loading state
+      submitBtn.disabled = true;
+      btnText.textContent = "Sending...";
+      btnSpinner.classList.remove("d-none");
+      formAlert.classList.add("d-none");
+
+      const payload = {
+        name: document.getElementById("name").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        phone: document.getElementById("phone").value.trim(),
+        service: document.getElementById("service").value,
+        message: document.getElementById("message").value.trim()
+      };
+
+      try {
+        // Using text/plain avoids CORS preflight issues with Google Apps Script
+        await fetch(SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+
+        // Show success message
+        formAlert.className = "alert alert-success";
+        formAlert.textContent = "Thank you! Your inquiry has been received. We will contact you shortly.";
+        formAlert.classList.remove("d-none");
+        form.reset();
+      } catch (err) {
+        formAlert.className = "alert alert-danger";
+        formAlert.textContent = "Something went wrong while sending your inquiry. Please try again later.";
+        formAlert.classList.remove("d-none");
+      } finally {
+        submitBtn.disabled = false;
+        btnText.textContent = "Submit Inquiry";
+        btnSpinner.classList.add("d-none");
+      }
+    });
+  </script>
+</body>
+</html>
